@@ -3,23 +3,6 @@ This is a fully bloated guide to setting up a music server with mpd, beets and b
 # unix
 So far, beetwerk has been tested on Arch Linux and Debian. It should work on any POSIX OS, that runs nodejs and python2. You probably have a very strong opinion on what is the _right_ system anyway, so choose what you like.
 
-# mpd
-While this is not a hard dependency, it makes a lot of sense to choose [mpd](http://www.musicpd.org/) as your music server.
-
-### reasons
-* built from the ground up as a server
-* everyone in the LAN can access/modify the playlist
-* [lots of clients](http://www.musicpd.org/clients/) for terminals, browsers, X11/Wayland and about every smartphone
-
-### config
-Read `man 5 mpd.conf`, set up typical stuff like the music library path and make sure that you enable [replaygain](https://en.wikipedia.org/wiki/Replaygain) (set it to `track`). When you wish to play full albums, you may set it temporarily to `album` in your client.
-
-### client
-If you don't know which client you should use, check out:
-* [ncmpcpp](http://ncmpcpp.rybczak.net/) (terminal)
-* [cantata](https://code.google.com/p/cantata/) (graphical)
-* [ympd](https://github.com/notandy/ympd) (browser, host it on your server)
-
 # beets
 ### install
 Add a new user called `beets` (or whatever the heck you like), read `man 8 useradd` if you need to.
@@ -104,7 +87,25 @@ wget "https://storage-new.newjamendo.com/albums/pornophonique - 8-bit lagerfeuer
 unzip porn*.zip
 beet import .
 ```
-If this has also worked, you're almost done!
+
+# mpd
+While this is not a hard dependency, it makes a lot of sense to choose [mpd](http://www.musicpd.org/) as your music server.
+
+### reasons
+* built from the ground up as a server
+* everyone in the LAN can access/modify the playlist
+* [lots of clients](http://www.musicpd.org/clients/) for terminals, browsers, X11/Wayland and about every smartphone
+
+### config
+Read `man 5 mpd.conf`, set up typical stuff like the music library path and make sure that you enable [replaygain](https://en.wikipedia.org/wiki/Replaygain) (set it to `track`). When you wish to play full albums, you may set it temporarily to `album` in your client.
+
+### client
+If you don't know which client you should use, check out:
+* [ncmpcpp](http://ncmpcpp.rybczak.net/) (terminal)
+* [cantata](https://code.google.com/p/cantata/) (graphical)
+* [ympd](https://github.com/notandy/ympd) (browser, host it on your server)
+
+
 
 # beetwerk
 At this point, you should have set up a music player and beets, both with working and tested configurations.
