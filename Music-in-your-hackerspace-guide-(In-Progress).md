@@ -1,7 +1,7 @@
 This is a fully bloated guide to setting up a music server with mpd, beets and beetwerk from scratch. If you only need the beetwerk part, [skip the rest.](#beetwerk)
 
 # unix
-So far, beetwerk has been tested on Arch Linux and Debian. It should work on any POSIX OS, that runs nodejs and python2. You probably have very strong opinions on what is the _right_ system anyway, so choose what you like.
+So far, beetwerk has been tested on Arch Linux and Debian. It should work on any POSIX OS, that runs nodejs and python2. You probably have a very strong opinion on what is the _right_ system anyway, so choose what you like.
 
 # mpd
 While this is not a hard dependency, it makes a lot of sense to choose [mpd](http://www.musicpd.org/) as your music server.
@@ -104,7 +104,7 @@ wget "https://storage-new.newjamendo.com/albums/pornophonique - 8-bit lagerfeuer
 unzip porn*.zip
 beet import .
 ```
-If this has also worked, you're almost done!
+If this has also worked, you&939;re almost done!
 
 # beetwerk
 At this point, you should have set up a music player and beets, both with working and tested configurations.
