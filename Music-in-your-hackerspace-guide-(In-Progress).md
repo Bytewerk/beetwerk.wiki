@@ -55,7 +55,6 @@ import:
     quiet_fallback: skip
     none_rec_action: ask
     timid: no
-    log: beets_log.txt
     autotag: yes
     quiet: no
     default_action: apply
@@ -68,7 +67,6 @@ paths:
     singleton: $genre/$artist/$title
     comp: Compilations/$album%aunique{}/$track $title
 
-#
 # Notes about specific plugins:
 # lastgenre:
 #     You probably have lots of people with a different taste of music genre. To make it easier
