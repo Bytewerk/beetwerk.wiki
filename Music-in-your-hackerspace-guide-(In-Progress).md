@@ -4,7 +4,7 @@ This is a fulld guide to setting up a music server with mpd, beets and beetwerk 
 * [unix](#unix)
 * [beets](#beets)
 * [mpd](#mpd)
-* [beetwerk](#beetwerk)
+* **[beetwerk](#beetwerk)**
 * [display](#display)
 
 # unix
