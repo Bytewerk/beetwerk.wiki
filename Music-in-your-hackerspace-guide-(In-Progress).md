@@ -104,7 +104,7 @@ wget "https://storage-new.newjamendo.com/albums/pornophonique - 8-bit lagerfeuer
 unzip porn*.zip
 beet import .
 ```
-If this has also worked, you&pmp;939;re almost done!
+If this has also worked, you're almost done!
 
 # beetwerk
 At this point, you should have set up a music player and beets, both with working and tested configurations.
