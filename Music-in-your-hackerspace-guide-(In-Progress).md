@@ -1,4 +1,4 @@
-This is a fully bloated guide to setting up a music server with mpd, beets and beetwerk from scratch. If you only need the beetwerk part, skip the rest.
+This is a fully bloated guide to setting up a music server with mpd, beets and beetwerk from scratch. If you only need the beetwerk part, [skip the rest.](#beetwerk)
 
 # mpd
 
