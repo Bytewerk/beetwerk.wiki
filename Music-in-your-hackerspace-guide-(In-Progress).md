@@ -117,7 +117,7 @@ Install nodejs on your operating system and use npm, the node package manager, t
 
 To be able to start beetwerk by typing its name, add the new nodejs folder to your `PATH` variable in your beets user's shells configuration file (eg. `~/.bash_profile`) and perform a new login:
 ```
-% PATH=$PATH:~/.node_modules/bin
+% PATH=$PATH:~/node_modules/.bin
 % exit
 # su beets
 ```
