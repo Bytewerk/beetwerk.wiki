@@ -1,6 +1,22 @@
 This is a fully bloated guide to setting up a music server with mpd, beets and beetwerk from scratch. If you only need the beetwerk part, [skip the rest.](#beetwerk)
 
+# unix
+So far, beetwerk has been tested on Arch Linux and Debian. It should work on any POSIX OS, that runs nodejs and python2. You probably have very strong opinions on what is the _right_ system anyway, so choose what you like.
+
 # mpd
+While this is not a hard dependency, it makes a lot of sense to choose mpd as your music server.
+
+Reasons:
+* built from the ground up as a server
+* everyone in the LAN can access/modify the playlist
+* [lots of clients](http://www.musicpd.org/clients/) for terminals, browsers, X11/Wayland and about every smartphone
+
+
+### client
+If you don't know which client you should use, check out:
+* [ncmpcpp](http://ncmpcpp.rybczak.net/) (terminal)
+* [cantata](https://code.google.com/p/cantata/) (graphical)
+* [ympd](https://github.com/notandy/ympd) (browser, host it on your server)
 
 # beets
 
