@@ -104,7 +104,7 @@ While this is not a hard dependency, it makes a lot of sense to choose [mpd](htt
 * [lots of clients](http://www.musicpd.org/clients/) for terminals, browsers, X11/Wayland and about every smartphone
 
 ### config
-Read `man 5 mpd.conf`, set up typical stuff like the music library path and make sure that you enable [replaygain](https://en.wikipedia.org/wiki/Replaygain) (set it to `track`). When you wish to play full albums, you may set it temporarily to `album` in your client.
+Read `man 5 mpd.conf`, set up typical stuff like the music library path (it must be the same as, or include the beets directory!) and make sure that you enable [replaygain](https://en.wikipedia.org/wiki/Replaygain) (set it to `track`). When you wish to play full albums, you may set it temporarily to `album` in your client.
 
 ### client
 If you don't know which client you should use, check out:
@@ -112,6 +112,9 @@ If you don't know which client you should use, check out:
 * [cantata](https://code.google.com/p/cantata/) (graphical)
 * [ympd](https://github.com/notandy/ympd) (browser, host it on your server)
 
+
+### testing
+Start your mpd server and launch a client, use it to play the album that you have downloaded earlier. When everything works, read on!
 
 
 # beetwerk
