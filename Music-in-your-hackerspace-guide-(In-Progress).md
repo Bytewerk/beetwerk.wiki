@@ -21,6 +21,24 @@ If you don't know which client you should use, check out:
 * [ympd](https://github.com/notandy/ympd) (browser, host it on your server)
 
 # beets
+### install
+Add a new user called `beets` (or whatever the heck you like), read `man 8 useradd` if you need to.
+
+It is important, that you always install the latest greatest version of [beets](http://beets.radbox.org), because otherwise you will have broken API calls in the [discogs plugin](https://twitter.com/b33ts/status/510888579883470848) for example, and also miss some of the awesome features that are only in the new versions. So in case you run a _bleeding edge_ distribution, simply install it with your package manager.
+
+In case it is not packaged or you run something solid as a mountain (read: outdated), then you are better off using the python package manager `pip`:
+
+```
+# su beets
+% pip install --user beets
+```
+
+### config
+Fire up your favorite editor and start hacking on your very own beets config file:
+
+`EDITOR=nano beet config -e`
+
+That is not a typo there, the beets main executable is called `beet`. Its developers also do a very good job in writing a documentation, so [open it in a new tab,](https://beets.readthedocs.org/en/latest/reference/config.html) but read on for some beetwerk / hackerspace specific recommendations.
 
 # beetwerk
 
