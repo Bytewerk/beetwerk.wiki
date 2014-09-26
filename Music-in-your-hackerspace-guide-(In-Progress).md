@@ -107,6 +107,23 @@ beet import .
 If this has also worked, you're almost done!
 
 # beetwerk
+At this point, you should have set up a music player and beets, both with working and tested configurations.
+Install nodejs on your operating system and use npm, the node package manager, to install beetwerk. You should run this command as the user, that should normally run beets, because npm installs its packages locally by default (which is what we want exactly).
+
+```
+% cd ~
+% npm install beetwerk
+```
+
+To be able to start beetwerk by typing its name, add the new nodejs folder to your `PATH` variable in your beets user's shells configuration file (eg. `~/.bash_profile`) and perform a new login:
+```
+% PATH=$PATH:~/.node_modules/bin
+% exit
+# su beets
+```
+
+Start beetwerk once, to let it generate the [default config](https://github.com/Bytewerk/beetwerk/blob/master/config.sample.js) (it will give you the path) and modify the file. After that, start beetwerk again and it will be ready to be accessed via the webinterface!
+
 
 # display
 Now that you have your all-new sorted library with shiny tags, it's time to set up some fancy display device. Basically anything will do, but make sure it is huge and easy to read. In our hackerspace, we have a reverse engineered a nice Lumino display for that purpose [(more information, in german).](http://wiki.bytewerk.org/index.php/LED-Laufschrift_fürs_Vereinsheim)
