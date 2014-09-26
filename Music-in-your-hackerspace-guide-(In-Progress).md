@@ -1,6 +1,11 @@
 This is a fully bloated guide to setting up a music server with mpd, beets and beetwerk from scratch. If you only need the beetwerk part, [skip the rest.](#beetwerk)
 
-{:toc}
+# toc
+* [unix](#unix)
+* [beets](#beets)
+* [mpd](#mpd)
+* [beetwerk](#beetwerk)
+* [display](#display)
 
 # unix
 So far, beetwerk has been tested on Arch Linux and Debian. It should work on any POSIX OS, that runs nodejs and python2. You probably have a very strong opinion on what is the _right_ system anyway, so choose what you like.
