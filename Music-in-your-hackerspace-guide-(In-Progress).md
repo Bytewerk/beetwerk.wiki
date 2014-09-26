@@ -123,11 +123,12 @@ Install nodejs on your operating system and use npm, the node package manager, t
 % npm install beetwerk
 ```
 
-To be able to start beetwerk by typing its name, add the new nodejs folder to your `PATH` variable in your beets user's shells configuration file (eg. `~/.bash_profile`) and perform a new login:
+To be able to start beetwerk by typing its name, add the new nodejs folder to your `PATH` variable in your beets user's shells configuration file (eg. `~/.bash_profile`) and perform a new login before starting beetwerk for the first time:
 ```
-% PATH=$PATH:~/node_modules/.bin
+% echo "PATH=\$PATH:~/node_modules/.bin" >> ~/.bash_profile
 % exit
 # su beets
+% beetwerk
 ```
 
 Start beetwerk once, to let it generate the [default config](https://github.com/Bytewerk/beetwerk/blob/master/config.sample.js) (it will give you the path) and modify the file. After that, start beetwerk again and it will be ready to be accessed via the webinterface!
