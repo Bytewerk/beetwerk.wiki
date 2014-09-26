@@ -38,7 +38,63 @@ Fire up your favorite editor and start hacking on your very own beets config fil
 
 `EDITOR=nano beet config -e`
 
-That is not a typo there, the beets main executable is called `beet`. Its developers also do a very good job in writing a documentation, so [open it in a new tab,](https://beets.readthedocs.org/en/latest/reference/config.html) but read on for some beetwerk / hackerspace specific recommendations.
+That is not a typo there, the beets main executable is called `beet`. Its developers also do a very good job in writing a documentation, so [open it in a new tab,](https://beets.readthedocs.org/en/latest/reference/config.html) and read on for a beetwerk specific example config:
+
+```yaml
+directory: "~/music_sorted"
+threaded: yes
+art_filename: cover
+
+import:
+    write: yes
+    copy: no
+    move: yes
+    delete: no
+    resume: ask
+    incremental: no
+    quiet_fallback: skip
+    none_rec_action: ask
+    timid: no
+    log: beets_log.txt
+    autotag: yes
+    quiet: no
+    default_action: apply
+    languages: [ "de",  "en" ]
+    flat: no
+    group_albums: no
+
+paths:
+    default: $genre/$albumartist/$album%aunique{}/$track $title
+    singleton: $genre/$artist/$title
+    comp: Compilations/$album%aunique{}/$track $title
+
+#
+# Notes about specific plugins:
+# lastgenre:
+#     You probably have lots of people with a different taste of music genre. To make it easier
+#     to find the music, use the lastgenre plugin to fetch the genre associated by most users
+#     and also streamline more obscure genres into coarser-grained ones.
+#     See also: paths, lastgenre
+# importfeeds:
+#    Show the location of imported music and also create the /home/beets/imported.m3u file, which
+#    is a log that contains the new files at the bottom.
+#    See also: importfeeds
+#
+plugins: fromfilename lyrics lastgenre fetchart embedart replaygain duplicates mpdupdate importfeeds 
+
+lastgenre:
+    source: artist
+    canonical: true
+
+replaygain:
+    backend: gstreamer
+
+importfeeds:
+    formats: m3u echo
+    dir: ~/
+    relative_to: /home/beets/music_sorted/
+```
+
 
 # beetwerk
 
