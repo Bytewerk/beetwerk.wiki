@@ -26,7 +26,7 @@ In case it is not packaged or you run something solid as a mountain (read: outda
 ### config
 Fire up your favorite editor and start hacking on your very own beets config file:
 
-`EDITOR=nano beet config -e`
+`% EDITOR=nano beet config -e`
 
 That is not a typo there, the beets main executable is called `beet`. Its developers also do a very good job in writing a documentation, so [open it in a new tab,](https://beets.readthedocs.org/en/latest/reference/config.html) and read on below for a beetwerk specific example config:
 
@@ -88,11 +88,11 @@ importfeeds:
 Make sure, that your beets user can has all needed rights for the music collection directory.
 When you're done, import an album to check if everything works fine. We'll grab the [CC-BY-NC-SA](http://creativecommons.org/licenses/by-nc-sa/3.0/) licensed _pornophonique_ album [8-bit lagerfeuer](https://www.jamendo.com/en/list/a7505/8-bit-lagerfeuer) in this example. Don't be offended by the name, it is really nice music from hackers with a gameboy and everything.
 ```
-mkdir Downloads
-cd Downloads
-wget "https://storage-new.newjamendo.com/albums/pornophonique - 8-bit lagerfeuer - a7505 --- Jamendo - MP3.zip"
-unzip porn*.zip
-beet import .
+% mkdir Downloads
+% cd Downloads
+% wget "https://storage-new.newjamendo.com/albums/pornophonique - 8-bit lagerfeuer - a7505 --- Jamendo - MP3.zip"
+% unzip porn*.zip
+% beet import .
 ```
 
 # mpd
