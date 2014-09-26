@@ -77,6 +77,8 @@ paths:
 #    Show the location of imported music and also create the /home/beets/imported.m3u file, which
 #    is a log that contains the new files at the bottom.
 #    See also: importfeeds
+# mpdupdate:
+#    Automagically updates your MPD database, so you can drag the songs in the playlist right away!
 #
 plugins: fromfilename lyrics lastgenre fetchart embedart replaygain duplicates mpdupdate importfeeds 
 
@@ -93,6 +95,16 @@ importfeeds:
     relative_to: /home/beets/music_sorted/
 ```
 
+Make sure, that your beets user can has all needed rights for the music collection directory.
+When you're done, import an album to check if everything works fine. We'll grab the [CC-BY-NC-SA](http://creativecommons.org/licenses/by-nc-sa/3.0/) licensed _pornophonique_ album [8-bit lagerfeuer](https://www.jamendo.com/en/list/a7505/8-bit-lagerfeuer) in this example. Don't be offended by the name, it is really nice music from hackers with a gameboy and everything.
+```
+mkdir Downloads
+cd Downloads
+wget "https://storage-new.newjamendo.com/albums/pornophonique - 8-bit lagerfeuer - a7505 --- Jamendo - MP3.zip"
+unzip porn*.zip
+beet import .
+```
+If this has also worked, you're almost done!
 
 # beetwerk
 
