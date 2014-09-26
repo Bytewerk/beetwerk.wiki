@@ -38,7 +38,7 @@ Fire up your favorite editor and start hacking on your very own beets config fil
 
 `EDITOR=nano beet config -e`
 
-That is not a typo there, the beets main executable is called `beet`. Its developers also do a very good job in writing a documentation, so [open it in a new tab,](https://beets.readthedocs.org/en/latest/reference/config.html) and read on for a beetwerk specific example config:
+That is not a typo there, the beets main executable is called `beet`. Its developers also do a very good job in writing a documentation, so [open it in a new tab,](https://beets.readthedocs.org/en/latest/reference/config.html) and read on below for a beetwerk specific example config:
 
 ```yaml
 directory: "~/music_sorted"
