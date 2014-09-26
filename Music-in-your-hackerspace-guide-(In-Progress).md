@@ -131,7 +131,7 @@ To be able to start beetwerk by typing its name, add the new nodejs folder to yo
 % beetwerk
 ```
 
-Start beetwerk once, to let it generate the [default config](https://github.com/Bytewerk/beetwerk/blob/master/config.sample.js) (it will give you the path) and modify the file. After that, start beetwerk again and it will be ready to be accessed via the webinterface. Grab any laptop or phone in your reach, point its browser to `http://yourmusicserver:1234/` and upload as many albums, as you like, one at a time!
+Start beetwerk once, to let it generate the [default config](https://github.com/Bytewerk/beetwerk/blob/master/config.sample.js) (it will give you the path) and modify the file manually. After that, start beetwerk again and it will be ready to be accessed via the webinterface. Grab any laptop or phone in your reach, point its browser to `http://yourmusicserver:1234/` and upload as many albums, as you like, one at a time!
 
 
 # display
