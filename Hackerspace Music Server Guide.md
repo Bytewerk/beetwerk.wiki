@@ -1,4 +1,4 @@
-This is a rough guide to setting up a music server with mpd, beets and beetwerk from scratch. If you only need the beetwerk part, [skip the rest.](#beetwerk)
+This is a rough guide to setting up a music server with _mpd_, _beets_ and _beetwerk_ from scratch. If you only need the beetwerk part, [skip the rest.](#beetwerk)
 
 # toc
 * [unix](#unix)
