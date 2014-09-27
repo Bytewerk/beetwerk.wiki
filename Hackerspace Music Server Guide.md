@@ -85,7 +85,7 @@ importfeeds:
     relative_to: /home/beets/music_sorted/
 ```
 
-Make sure, that your beets user can has all needed rights for the music collection directory.
+Make sure, that your beets user has the required permissions for the music collection directory.
 When you're done, import an album to check if everything works fine. We'll grab the [CC-BY-NC-SA](http://creativecommons.org/licenses/by-nc-sa/3.0/) licensed _pornophonique_ album [8-bit lagerfeuer](https://www.jamendo.com/en/list/a7505/8-bit-lagerfeuer) in this example. Don't be offended by the name, it is really nice music from hackers with a gameboy and everything.
 ```
 % mkdir Downloads
