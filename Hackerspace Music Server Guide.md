@@ -20,8 +20,10 @@ In case it is not packaged or you run something solid as a mountain (read: outda
 
 ```
 # su beets
-% pip install --user beets
+% pip install --user beets discogs-client
 ```
+
+The [discogs-client](https://github.com/discogs/discogs_client/) package allows beets - when properly configured - to use the [Discogs](http://www.discogs.com/) database side by side with the one from [MusicBrainz](http://musicbrainz.org/), when properly configured (see below).
 
 ### config
 Fire up your favorite editor and start hacking on your very own beets config file:
@@ -70,7 +72,7 @@ paths:
 # mpdupdate:
 #    Automagically updates your MPD database, so you can drag the songs in the playlist right away!
 #
-plugins: fromfilename lyrics lastgenre fetchart embedart replaygain duplicates importfeeds  mpdupdate
+plugins: fromfilename lyrics lastgenre fetchart embedart replaygain duplicates importfeeds mpdupdate discogs
 
 lastgenre:
     source: artist
