@@ -5,7 +5,7 @@ Feel free to update and expand this table (especially for mobile browsers), also
 
 Browser  | Status | Comment
 -------- | ------ | ----------------
-Firefox (Gecko, v?)      | NOK    | Command input field doesn't have 100% width; Drag 'n' drop doesn't work (but clicking the terminal and then using the file select dialog works fine)
-Qupzilla (Webkit, 1.6.6) | OK     | Main testing browser; CSS Animations don't work (not important)
-Chromium (Webkit, v?)    |  
-dwb (Webkit, 2014.03.07) | NOK    | It didn't show any beets output at all
+Firefox (v?/Gecko)      | NOK    | Command input field doesn't have 100% width; Drag 'n' drop doesn't work (but clicking the terminal and then using the file select dialog works fine)
+Qupzilla (1.6.6/Webkit) | OK     | Main testing browser; CSS Animations don't work (not important)
+Chromium (v?/Webkit)    |  
+dwb (2014.03.07/Webkit) | NOK    | It didn't show any beets output at all
