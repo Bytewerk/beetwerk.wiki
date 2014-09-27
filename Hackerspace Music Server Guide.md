@@ -119,7 +119,7 @@ Start your mpd server and launch a client, use it to play the album that you hav
 
 # beetwerk
 At this point, you should have set up a music player and beets, both with working and tested configurations.
-Install nodejs on your operating system and use npm, the node package manager, to install beetwerk. You should run this command as the user, that should normally run beets, because npm installs its packages locally by default (which is what we want exactly).
+Install nodejs on your operating system and use npm, the node package manager, to install beetwerk. You should run this command as the user who should normally run beets, because npm installs its packages locally by default (which is what we want exactly).
 
 ```
 % cd ~
