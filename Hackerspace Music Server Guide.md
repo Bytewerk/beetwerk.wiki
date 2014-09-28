@@ -23,7 +23,7 @@ In case it is not packaged or you run something solid as a mountain (read: outda
 % pip install --user beets discogs-client
 ```
 
-The [discogs-client](https://github.com/discogs/discogs_client/) package allows beets - when properly configured - to use the [Discogs](http://www.discogs.com/) database side by side with the one from [MusicBrainz](http://musicbrainz.org/), when properly configured (see below).
+The [discogs-client](https://github.com/discogs/discogs_client/) package allows beets to use the [Discogs](http://www.discogs.com/) database side by side with the one from [MusicBrainz](http://musicbrainz.org/), when properly configured (see below).
 
 ### config
 Fire up your favorite editor and start hacking on your very own beets config file:
