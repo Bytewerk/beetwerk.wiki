@@ -11,7 +11,7 @@ Command-input doesn't have 100% width.
 
 Drag 'n' drop is definatelly WORKING with 32.0.3
 
-## Webkit (and its fork [blink](http://www.chromium.org/blink))
+## Webkit ([blink](http://www.chromium.org/blink))
 
 ### Chromium
 
