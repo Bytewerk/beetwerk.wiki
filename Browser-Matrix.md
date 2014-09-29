@@ -24,7 +24,7 @@ CSS Animations don't work
 Broken! Doesn't show any beets output at all. More info needed.
 
 
-
+# Test Notes
 ## List of features, that should be tested:
 * File upload (drag 'n' drop, click)
 * Is beet output visible?
