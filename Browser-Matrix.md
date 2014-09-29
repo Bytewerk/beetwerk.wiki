@@ -7,13 +7,16 @@ Feel free to update and expand this page (especially for mobile browsers), also 
 ## Gecko
 
 ### Firefox 32.0.3
-Command-input doesn't have 100% width.
+Command-input doesn't have 100% width. CSS animations WORK.
 
 Drag 'n' drop is definatelly WORKING with 32.0.3
 
 ## Webkit ([blink](http://www.chromium.org/blink))
 
-### Chromium
+### Chromium 37.0.2062.120
+Input field isn't 100%, text is breaking out of the terminal to the right. CSS Animations are broken.
+
+Everything else works!
 
 ### Qupzilla 1.6.6
 CSS Animations don't work. Other than that, this is the main testing browser and everything works fine.
