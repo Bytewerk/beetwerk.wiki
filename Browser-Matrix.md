@@ -16,7 +16,7 @@ Drag 'n' drop is definatelly WORKING with 32.0.3
 ### Chromium
 
 ### Qupzilla 1.6.6
-CSS Animations don't work
+CSS Animations don't work. Other than that, this is the main testing browser and everything works fine.
 
 
 ### dwb 2014.03.07
