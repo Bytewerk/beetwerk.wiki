@@ -11,7 +11,7 @@ Command-input doesn't have 100% width. CSS animations WORK.
 
 Drag 'n' drop is definatelly WORKING with 32.0.3
 
-## Webkit and [blink](http://www.chromium.org/blink)
+## Webkit and [Blink](http://www.chromium.org/blink)
 
 ### Chromium 37.0.2062.120
 Input field isn't 100%, text is breaking out of the terminal to the right. CSS Animations are broken.
