@@ -9,3 +9,12 @@ Firefox (v?/Gecko)      | NOK    | Command input field doesn't have 100% width; 
 Qupzilla (1.6.6/Webkit) | OK     | Main testing browser; CSS Animations don't work (not important)
 Chromium (v?/Webkit)    |  
 dwb (2014.03.07/Webkit) | NOK    | It didn't show any beets output at all
+
+
+List of features, that should be tested:
+* File upload (drag 'n' drop, click)
+* Is beet output visible?
+* Are multiple choice selections clickable?
+* Command input field (style, function)
+* Scrollbar
+* CSS Animations
