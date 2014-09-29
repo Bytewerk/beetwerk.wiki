@@ -22,9 +22,8 @@ Everything else works!
 CSS Animations don't work. Other than that, this is the main testing browser and everything works fine.
 
 
-### dwb 2014.03.07
-
-Broken! Doesn't show any beets output at all. More info needed.
+### dwb 2014.03.07 (webkitgtk2: 2.4.5)
+Tested on Arch Linux and works.
 
 
 # Test Notes
